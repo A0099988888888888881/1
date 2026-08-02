@@ -1,0 +1,6 @@
+{
+  "appId": "com.arabindahatua.portfolio",
+  "appName": "Arabinda Hatua Portfolio",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
